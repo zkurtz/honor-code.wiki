@@ -5,9 +5,9 @@ Welcome to Honor Code – Accelerating Your Python Development
 ## Facing Growing Pains in Your Python Development?
 
 If you lead an academic research group, a local government data science team, or a small business that develops Python-based tools or analyses, you've likely encountered these common challenges:
-- Code Reusability: How can your team effectively reuse each other's code and avoid redundant development?
-- Repository Organization: What's the optimal way to configure and organize your GitHub repositories to prevent project delays caused by broken code and complex installations?
-- Long-Term Sustainability: How can you ensure that the projects and tools you build today remain accessible and usable in the future?
+- Code Reusability: How can our team members reuse each other's code to avoid redundant effort?
+- Repository Organization: How should we configure and organize our GitHub repositories to prevent project delays caused by broken code and complex installations?
+- Long-Term Sustainability: How can we ensure that the projects and tools we build today remain accessible and usable in the future?
 
 
 ## Supercharge Your Team with Honor Code
