@@ -1,15 +1,21 @@
-Welcome to the home page of Honor Code, a code development acceleration consultancy. We help small python shops to realize their full potential via improved tooling and coding practices at minimal cost.
+Welcome to Honor Code – Accelerating Your Python Development
 
-If you run academic research group, local government data science team, or small business that develops python-based tools or analyses, you have probably already started encounter the problems of the trade:
-- How can I get my whole team to effectively reuse each other's code rather than repeatedly developing things from scratch?
-- What's the best way to configure and organize our repo(s) on github so that projects don't get bogged down with broken code and complicated installations?
-- How can we ensure that specific projects or tools we build today will still be findable and useable a year from now?
+Honor Code is a code development acceleration consultancy focused on helping small Python teams reach their full potential. We achieve this through improved tooling and coding practices, all at a minimal cost.
 
-Our core offering is a consulting relationship to supercharge your team's coding practice by
-1. Understanding your core goals.
-1. Setting up and customizing the latest code practice tools to serve your goals.
-1. Providing "for dummies"-level how-to guides so that your team becomes self-sustaining with respect to software development going forward.
-1. Upon request, ongoing trainings and consultations to keep your team in lockstep for maximal productivity.
+# Facing Growing Pains in Your Python Development?
 
+If you lead an academic research group, a local government data science team, or a small business that develops Python-based tools or analyses, you've likely encountered these common challenges:
+- Code Reusability: How can your team effectively reuse each other's code and avoid redundant development?
+- Repository Organization: What's the optimal way to configure and organize your GitHub repositories to prevent project delays caused by broken code and complex installations?
+- Long-Term Sustainability: How can you ensure that the projects and tools you build today remain accessible and usable in the future?
+
+
+# Supercharge Your Team with Honor Code
+
+Our core offering is a consulting partnership designed to elevate your team's coding practices. We achieve this through a four-step process:
+1. Understanding Your Needs: We begin by thoroughly understanding your core goals and challenges.
+1. Tailored Tooling: We set up and customize the latest code practice tools specifically for your needs.
+1. Empowering Your Team: We provide clear and concise "for dummies"-level guides to empower your team to become self-sufficient in software development.
+1. Ongoing Support: We offer ongoing training and consultations (upon request) to keep your team aligned and maximize productivity.
 
 
