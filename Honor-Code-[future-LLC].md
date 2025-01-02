@@ -2,7 +2,7 @@ Welcome to Honor Code, a code development acceleration consultancy focused on he
 
 ## Facing growing pains in your python development?
 
-If you lead an academic research group, a local government data science team, or a small business that develops Python-based tools or analyses, you've likely encountered these common challenges:
+If you lead a research group, a local government data science team, or a small business that develops Python-based tools or analyses, you've likely encountered these common challenges:
 - Code Reusability: How can our team members reuse each other's code to avoid redundant effort?
 - Repository Organization: How should we configure and organize our GitHub repositories to prevent project delays caused by broken code and complex installations?
 - Long-Term Sustainability: How can we ensure that the projects and tools we build today remain accessible and usable in the future?
