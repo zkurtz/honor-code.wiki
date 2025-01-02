@@ -1,4 +1,4 @@
-Welcome to Honor Code, a code development acceleration consultancy focused on helping small Python teams reach their full potential. We achieve this through improved tooling and coding practices, all at a minimal cost.
+Welcome to Honor Code, a code development acceleration consultancy helping small Python teams reach their full potential. We achieve this through improved tooling and coding practices, all at a minimal cost.
 
 ## Facing growing pains in your python development?
 
